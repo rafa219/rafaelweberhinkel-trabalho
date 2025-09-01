@@ -1,0 +1,188 @@
+/* Reset básico para remover margens e padronizar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Estilo geral do corpo do site */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 30px; /* aumenta o tamanho padrão do texto */
+  line-height: 1.8; /* deixa o texto mais espaçado */
+  color: #333;
+  background-color: #fafafa;
+  padding: 20px;
+}
+
+/* Menu fixo no topo */
+nav {
+    background-color: #222;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ff9800;
+}
+
+/* Espaçamento para não ficar escondido atrás do menu fixo */
+main {
+    margin-top: 80px;
+    padding: 20px;
+}
+
+/* Cabeçalhos */
+h1, h2 {
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* Seções de texto */
+p {
+    margin-bottom: 15px;
+}
+
+/* Estilo do portfólio */
+.portfolio-list a {
+    display: block;
+    margin-bottom: 10px;
+    color: #0066cc;
+    text-decoration: none;
+}
+.portfolio-list a:hover {
+    text-decoration: underline;
+}
+
+/* Estilo do formulário de contato */
+#contato {
+    padding: 40px;
+    background-color: #f9f9f9;
+}
+
+#contato h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Container lado a lado */
+.contato-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap; /* Permite quebrar linha em telas pequenas */
+}
+
+/* Formulário */
+#contato form {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+#contato label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#contato input,
+#contato textarea {
+    padding: 10px;
+    font-size: 16px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#contato button {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#contato button:hover {
+    background-color: #0056b3;
+}
+
+/* Contato direto */
+.contato-direto {
+    flex: 1;
+    min-width: 350px;
+    max-width: 500px;
+    font-size: 25px;
+}
+
+.contato-direto h3 {
+    margin-bottom: 25px;
+}
+
+.contato-direto a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.contato-direto a:hover {
+    text-decoration: underline;
+}
+
+
+/* Ajuste das imagens */
+.img-flutuante {
+  float: right;
+  width: 200px;
+  height: auto;
+  margin: 20px;  /* espaço entre imagem e texto */
+  margin-top: 70px;
+  border: 2px solid black;
+}
+
+.img-float{
+    float: right;
+  width: 500px;
+  height: auto;
+  margin: 20px;  /* espaço entre imagem e texto */
+  margin-top: 70px;
+  border: 2px solid black;
+}
+/* Deixando links melhores */
+.portfolio-list li {
+  margin-bottom: 10px;
+}
+
+.portfolio-list li a {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.portfolio-list li a:hover {
+  text-decoration: underline;
+}
